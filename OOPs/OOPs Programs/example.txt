@@ -1,0 +1,4 @@
+Line 1: This is the first line.
+Line 2: This is the second line of content.
+Line 3: This line is appended to the file using ios::app.
+Line 4: This line is written using fstream after seeking to end.
